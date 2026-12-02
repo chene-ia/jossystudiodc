@@ -21,49 +21,38 @@
     <div id="promoModal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/85 backdrop-blur-md transition-opacity duration-300">
         <div class="relative bg-luxury-dark border-2 border-luxury-gold/50 rounded-3xl p-5 max-w-sm w-full shadow-2xl text-center space-y-4 animate-scaleUp">
             
-            <!-- Botón X flotante para cerrar el anuncio -->
             <button onclick="closeModal()" class="absolute top-3 right-3 z-20 bg-luxury-black/80 hover:bg-luxury-gold text-luxury-gold hover:text-black w-9 h-9 rounded-full flex items-center justify-center border border-luxury-gold/50 transition-all shadow-md" aria-label="Cerrar anuncio">
                 <i class="fa-solid fa-xmark text-base"></i>
             </button>
 
-            <!-- Contenedor del Carrusel de Imágenes -->
             <div class="relative rounded-2xl overflow-hidden border border-luxury-gold/30 w-full bg-black/40">
-                
-                <!-- Diapositiva 1: Nuevos Servicios (Aparece Primero) -->
                 <div class="carousel-slide block">
                     <img src="nuevos-servicios.jpeg" alt="Nuevos Servicios JossyStudioDC" class="w-full h-auto block object-cover max-h-[360px] mx-auto">
                 </div>
-
-                <!-- Diapositiva 2: Horarios de Atención (Aparece Segundo) -->
                 <div class="carousel-slide hidden">
                     <img src="horarios.jpeg" alt="Horarios de Atención JossyStudioDC" class="w-full h-auto block object-cover max-h-[360px] mx-auto">
                 </div>
 
-                <!-- Botón Izquierda (Anterior) -->
                 <button onclick="changeSlide(-1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-luxury-gold text-luxury-gold hover:text-black w-8 h-8 rounded-full flex items-center justify-center border border-luxury-gold/40 transition-all">
                     <i class="fa-solid fa-chevron-left text-xs"></i>
                 </button>
-
-                <!-- Botón Derecha (Siguiente) -->
                 <button onclick="changeSlide(1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-luxury-gold text-luxury-gold hover:text-black w-8 h-8 rounded-full flex items-center justify-center border border-luxury-gold/40 transition-all">
                     <i class="fa-solid fa-chevron-right text-xs"></i>
                 </button>
             </div>
 
-            <!-- Indicadores de puntos (Dots) -->
             <div class="flex justify-center gap-2 pt-1">
                 <span class="dot w-2.5 h-2.5 rounded-full bg-luxury-gold cursor-pointer transition-all" onclick="currentSlide(1)"></span>
                 <span class="dot w-2.5 h-2.5 rounded-full bg-luxury-gold/40 cursor-pointer transition-all" onclick="currentSlide(2)"></span>
             </div>
 
-            <!-- Botón de acción principal -->
             <button onclick="closeModal()" class="w-full py-3 px-6 rounded-2xl text-xs font-bold uppercase tracking-widest text-black gold-gradient-bg hover:opacity-95 transition-all shadow-lg shadow-luxury-gold/20">
                 VER PÁGINA PRINCIPAL
             </button>
         </div>
     </div>
 
-    <!-- MODAL / SELECTOR DE STAFF PARA WHATSAPP -->
+    <!-- MODAL / SELECTOR DE STAFF (Actualizado sin Priscila) -->
     <div id="staffModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md transition-opacity duration-300">
         <div class="relative bg-luxury-dark border-2 border-luxury-gold/50 rounded-3xl p-6 max-w-sm w-full shadow-2xl text-center space-y-4">
             <button onclick="closeStaffModal()" class="absolute top-3 right-3 text-gray-400 hover:text-white bg-luxury-card w-8 h-8 rounded-full flex items-center justify-center border border-luxury-gold/30">
@@ -76,6 +65,7 @@
             </div>
 
             <div class="space-y-3 pt-2">
+                <!-- Manicurista - Mayte Silva -->
                 <a href="https://wa.me/51993676070?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20una%20cita%20con%20Mayte%20Silva%20(Manicurista%20y%20Lashista)." target="_blank"
                    class="w-full py-3 px-4 rounded-xl bg-luxury-card border border-luxury-gold/30 hover:bg-luxury-gold hover:text-black transition-all flex items-center justify-between group shadow-md">
                     <span class="flex items-center gap-3 text-left">
@@ -88,25 +78,14 @@
                     <i class="fa-brands fa-whatsapp text-[#25D366] group-hover:text-black text-xl"></i>
                 </a>
 
-                <a href="https://wa.me/51922121107?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20una%20cita%20con%20Sofia%20Huerta%20(Estilista%20y%20Maquilladora)." target="_blank"
+                <!-- Estilista - Sofia Huerta -->
+                <a href="https://wa.me/51999999991?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20una%20cita%20con%20Sofia%20Huerta%20(Estilista%20y%20Maquilladora)." target="_blank"
                    class="w-full py-3 px-4 rounded-xl bg-luxury-card border border-luxury-gold/30 hover:bg-luxury-gold hover:text-black transition-all flex items-center justify-between group shadow-md">
                     <span class="flex items-center gap-3 text-left">
                         <i class="fa-solid fa-scissors text-luxury-gold group-hover:text-black text-lg"></i>
                         <span>
                             <strong class="block uppercase tracking-wider text-xs font-bold">Estilista / Maquilladora</strong>
                             <span class="text-xs text-luxury-beige group-hover:text-black/80 font-medium">Sofia Huerta</span>
-                        </span>
-                    </span>
-                    <i class="fa-brands fa-whatsapp text-[#25D366] group-hover:text-black text-xl"></i>
-                </a>
-
-                <a href="https://wa.me/51940510357?text=Hola%2C%20quiero%20informaci%C3%B3n%20para%20una%20cita%20con%20Priscila%20Silva%20(Fisioterapeuta%20y%20Masajista)." target="_blank"
-                   class="w-full py-3 px-4 rounded-xl bg-luxury-card border border-luxury-gold/30 hover:bg-luxury-gold hover:text-black transition-all flex items-center justify-between group shadow-md">
-                    <span class="flex items-center gap-3 text-left">
-                        <i class="fa-solid fa-spa text-luxury-gold group-hover:text-black text-lg"></i>
-                        <span>
-                            <strong class="block uppercase tracking-wider text-xs font-bold">Fisioterapeuta / Masajista</strong>
-                            <span class="text-xs text-luxury-beige group-hover:text-black/80 font-medium">Priscila Silva</span>
                         </span>
                     </span>
                     <i class="fa-brands fa-whatsapp text-[#25D366] group-hover:text-black text-xl"></i>
@@ -122,19 +101,26 @@
     <div class="absolute inset-0 z-0 bg-gradient-to-t from-luxury-black via-luxury-black/90 to-luxury-black/70"></div>
 
     <!-- CONTENEDOR PRINCIPAL -->
-    <main class="relative z-10 w-full max-w-md mx-auto my-auto space-y-5 py-4">
+    <main class="relative z-10 w-full max-w-md mx-auto my-auto space-y-4 py-4">
         
         <header class="text-center space-y-1">
             <span class="text-xs uppercase tracking-[0.4em] text-luxury-beige font-medium">Bienvenidos a</span>
         </header>
 
-        <div class="relative rounded-2xl overflow-hidden border border-luxury-gold/40 bg-luxury-dark/90 backdrop-blur-md p-3 shadow-2xl flex items-center justify-center aspect-square max-w-[260px] mx-auto">
+        <div class="relative rounded-2xl overflow-hidden border border-luxury-gold/40 bg-luxury-dark/90 backdrop-blur-md p-3 shadow-2xl flex items-center justify-center aspect-square max-w-[250px] mx-auto">
             <img src="logo.jpeg" alt="JossyStudioDC Logo Oficial" class="w-full h-full object-contain">
         </div>
 
         <div class="text-center space-y-1 pt-1">
             <h2 class="font-serif italic text-lg sm:text-xl text-luxury-beige">"Realza tu belleza, descubre tu estilo"</h2>
         </div>
+
+        <!-- UBICACIÓN / ENLACE A GOOGLE MAPS -->
+        <!-- (REEMPLAZA el enlace de Google Maps dentro del href="" con tu dirección exacta) -->
+        <a href="https://maps.app.goo.gl/TU_LINK_DE_GOOGLE_MAPS" target="_blank"
+           class="w-full py-2.5 px-4 rounded-xl text-xs font-medium text-luxury-beige bg-luxury-dark/80 border border-luxury-gold/30 hover:border-luxury-gold transition-all flex items-center justify-center gap-2 shadow-md">
+            <i class="fa-solid fa-location-dot text-luxury-gold"></i> Ver Ubicación en Google Maps
+        </a>
 
         <!-- BOTONES PRINCIPALES -->
         <div class="space-y-3 pt-1">
